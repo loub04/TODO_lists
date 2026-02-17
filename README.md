@@ -1,2 +1,4 @@
 # TODO_lists
-Implementation of a todo list 
+I am implementing Todo lists in different coding languages.
+At first it will be limited on the terminal but an interface version will be added.
+My goal is to show that I can accomplish the same result in different coding languages to show how versatile my skillset is.
