@@ -4,4 +4,5 @@ At first it will be limited on the terminal but an interface version will be add
 My goal is to show that I can accomplish the same result in different coding languages to show how versatile my skillset is.
 
 Todo lists in the following languages added:
-- Python
+- an object-oriented approach in C++ that extracts the todo list on termination
+- an CLI version in python
